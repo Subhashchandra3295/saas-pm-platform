@@ -5,7 +5,7 @@ A multi-tenant project management platform — organizations, projects, and task
 auth, Redis-cached reads, BullMQ background jobs, and a typed Next.js frontend
 talking to a NestJS API.
 
-**Live demo:** _deploying — see [DEPLOYMENT.md](./DEPLOYMENT.md) for the Railway + Vercel setup._
+**Live demo:** [saas-pm-platform.vercel.app](https://saas-pm-platform.vercel.app) (frontend on Vercel, API on Railway — see [DEPLOYMENT.md](./DEPLOYMENT.md))
 
 ## Problem
 
